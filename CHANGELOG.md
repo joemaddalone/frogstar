@@ -1,3 +1,10 @@
+## [1.36.1](https://github.com/joemaddalone/frogstar/compare/v1.36.0...v1.36.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **ci:** align node to 24 and sync lock file for npm 10 ([75bfb40](https://github.com/joemaddalone/frogstar/commit/75bfb40e67b055b885577e940ab43a60c31e0d14))
+
 # [1.36.0](https://github.com/joemaddalone/frogstar/compare/v1.35.0...v1.36.0) (2026-02-26)
 
 
